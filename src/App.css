@@ -1,0 +1,40 @@
+@import "../src/webroot/vendors/mdi/css/materialdesignicons.min";
+@import "../src/webroot/vendors/css/vendor.bundle.base";
+@import "../src/webroot/css/style";
+@import "../src/webroot/css/custome";
+
+.row.fomr_Acsd input.form-control {
+  background: #f1f5f9 !important;
+  border: none !important;
+  border-radius: 5px;
+  font-weight: 400;
+  padding: 10px 0px 10px 10px;
+  height: auto;
+  text-transform: inherit;
+  width: 100%;
+  margin-top: 5px;
+  margin-bottom: 20px;
+}
+​ .row.fomr_Acsd label {
+  font-size: 15px;
+  margin-top: 10px;
+}
+​ .row.fomr_Acsd img {
+  width: 100px;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.modal-content {
+  width: 126%;
+}
+
+.active>.page-link, .page-link.active {
+  z-index: 3;
+  color: white;
+  background-color: #086bec;
+  border-color: #0869e8;
+}
